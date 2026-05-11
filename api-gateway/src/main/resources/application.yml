@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      mvc:
+        routes:
+          # Toutes les requêtes /api/books/** sont routées vers catalog-service
+          - id: catalog-service
+            uri: http://localhost:8081
+            predicates:
+              - Path=/api/books/**
+
+          # Les prêts et les étudiants sont gérés par loan-service
+          - id: loan-service-loans
+            uri: http://localhost:8082
+            predicates:
+              - Path=/api/loans/**
+
+          - id: loan-service-students
+            uri: http://localhost:8082
+            predicates:
+              - Path=/api/students/**
+
+          # Les endpoints internes ne sont PAS exposés ici (pas de route /internal/**)
+          # Ils ne sont accessibles que depuis le réseau interne (loan-service → catalog-service directement)

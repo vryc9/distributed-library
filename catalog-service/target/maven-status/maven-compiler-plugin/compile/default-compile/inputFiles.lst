@@ -1,0 +1,16 @@
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/CatalogServiceApplication.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/application/BookApplicationService.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/domain/Book.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/domain/BusinessException.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/domain/ResourceNotFoundException.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/infrastructure/mapper/BookMapper.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/infrastructure/persistence/BookJpaEntity.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/infrastructure/persistence/BookJpaRepository.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/ApiExceptionHandler.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/BookController.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/InternalBookController.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/dto/AvailabilityResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/dto/BookResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/dto/CreateBookRequest.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/dto/ErrorResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/catalog-service/src/main/java/com/example/catalog/web/mapper/BookResponseMapper.java

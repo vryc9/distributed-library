@@ -1,0 +1,17 @@
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/LoanServiceApplication.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/application/LoanApplicationService.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/application/LoanView.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/domain/BusinessException.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/domain/Loan.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/domain/ResourceNotFoundException.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/infrastructure/client/AvailabilityResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/infrastructure/client/CatalogClient.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/infrastructure/mapper/LoanMapper.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/infrastructure/persistence/LoanJpaEntity.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/infrastructure/persistence/LoanJpaRepository.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/ApiExceptionHandler.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/LoanController.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/dto/CreateLoanRequest.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/dto/ErrorResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/dto/LoanResponse.java
+/Users/enzo/Documents/dev/java/distributed-library/loan-service/src/main/java/com/example/loan/web/mapper/LoanResponseMapper.java
